@@ -1,5 +1,8 @@
 # Concert Landing Page
 
+
+> **Live demo:** https://mariahbork.github.io/artist_landing_page/
+
 A landing page for a fictional concert, built with **HTML and CSS**. The exercise was
 structuring a promotional page around a single goal: getting the visitor to buy a ticket.
 
